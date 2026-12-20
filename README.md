@@ -283,4 +283,4 @@ with.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). Third-party notices are in [NOTICE](NOTICE).
