@@ -1,0 +1,89 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "BanlanX Wi-Fi LED",
+        "description": "Type the controller's IP address, or leave it empty to scan a whole network for controllers.",
+        "data": {
+          "host": "IP address (optional)",
+          "network": "Network to scan"
+        },
+        "data_description": {
+          "host": "The controller's address on your LAN. Leave empty to scan.",
+          "network": "An IPv4 network in CIDR form, such as 192.168.1.0/24. Up to a /22 (1022 addresses)."
+        }
+      },
+      "pick": {
+        "title": "Choose a controller",
+        "data": {
+          "device": "Controller"
+        }
+      }
+    },
+    "error": {
+      "not_found": "No new BanlanX controller answered. Check that it is powered, on the same network as Home Assistant, and not already added.",
+      "invalid_network": "Enter an IPv4 network such as 192.168.1.0/24.",
+      "network_too_large": "That network is too big to scan. Use a /22 or smaller, or type the controller's IP address."
+    },
+    "abort": {
+      "already_configured": "This controller is already added."
+    }
+  },
+  "entity": {
+    "number": {
+      "speed": {
+        "name": "Effect speed"
+      },
+      "length": {
+        "name": "Effect length"
+      },
+      "sensitivity": {
+        "name": "Microphone sensitivity"
+      }
+    },
+    "switch": {
+      "direction": {
+        "name": "Reverse direction"
+      },
+      "loop": {
+        "name": "Auto-cycle effects"
+      },
+      "play": {
+        "name": "Play effect"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Mode",
+        "state": {
+          "static_color": "Static color",
+          "static_white": "Static white",
+          "dynamic_color": "Dynamic color",
+          "dynamic_white": "Dynamic white",
+          "music_color": "Music (color)",
+          "music_white": "Music (white)",
+          "custom": "Custom"
+        }
+      },
+      "effect": {
+        "name": "Effect"
+      },
+      "audio_input": {
+        "name": "Audio input",
+        "state": {
+          "internal_mic": "Built-in microphone",
+          "line_in": "Music player (line in)",
+          "external_mic": "External microphone"
+        }
+      },
+      "on_power": {
+        "name": "Power-on state",
+        "state": {
+          "off": "Off",
+          "on": "On",
+          "restore": "Previous state"
+        }
+      }
+    }
+  }
+}

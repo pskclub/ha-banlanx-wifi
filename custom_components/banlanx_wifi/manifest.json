@@ -1,0 +1,14 @@
+{
+  "domain": "banlanx_wifi",
+  "name": "BanlanX Wi-Fi LED (SP530E)",
+  "codeowners": ["@pskclub"],
+  "config_flow": true,
+  "dependencies": ["network"],
+  "documentation": "https://github.com/pskclub/ha-banlanx-wifi",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/pskclub/ha-banlanx-wifi/issues",
+  "loggers": ["custom_components.banlanx_wifi"],
+  "requirements": [],
+  "version": "0.3.0"
+}

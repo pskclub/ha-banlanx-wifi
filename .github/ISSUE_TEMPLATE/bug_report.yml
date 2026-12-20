@@ -1,0 +1,48 @@
+name: Bug report
+description: Something doesn't work as described.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Integration version
+      placeholder: "0.3.0"
+    validations:
+      required: true
+  - type: input
+    id: ha_version
+    attributes:
+      label: Home Assistant version
+      placeholder: "2026.12.2"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Controller model and firmware
+      description: The firmware is on the device page in Home Assistant.
+      placeholder: "SP530E, V2.0.13"
+  - type: dropdown
+    id: install
+    attributes:
+      label: How does Home Assistant run?
+      options:
+        - Home Assistant OS
+        - Container (Docker on Linux)
+        - Container (Docker Desktop on macOS or Windows)
+        - Core
+        - Other
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics and logs
+      description: >
+        Device page → ⋮ → Download diagnostics, and debug logs (see the README).
+        Drag files here. Remove anything you don't want to share.
